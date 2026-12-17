@@ -1,6 +1,6 @@
 # food_app
 
-A new Flutter project.
+check folder name project_figure to see interface demo
 
 ## Getting Started
 
